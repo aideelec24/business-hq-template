@@ -1,0 +1,81 @@
+# ==============================================================================
+# 1. Secrets, variables d'environnement & identifiants (NE JAMAIS COMMITER)
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*credentials*.json
+*service-account*.json
+*secret*
+secrets/
+
+# ==============================================================================
+# 2. Données clients sensibles / PII & exports privés
+# ==============================================================================
+private/
+clients/
+exports-clients/
+factures/
+devis-clients/
+*.sqlite
+*.db
+
+# ==============================================================================
+# 3. Médias lourds & fichiers de montage vidéo / design
+# ==============================================================================
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.webm
+*.mts
+*.m2ts
+*.wav
+*.aiff
+*.flac
+*.mp3
+*.m4a
+*.psd
+*.ai
+*.indd
+*.prproj
+*.aep
+*.drp
+*.fcpxml
+*.blend
+projects/**/raw/
+projects/**/renders/
+projects/**/media/
+
+# ==============================================================================
+# 4. Dépendances, caches & builds temporaires
+# ==============================================================================
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+tmp/
+temp/
+*.tmp
+*.log
+
+# ==============================================================================
+# 5. Système & éditeurs
+# ==============================================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
